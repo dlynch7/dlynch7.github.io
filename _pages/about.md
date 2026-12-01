@@ -8,15 +8,15 @@ redirect_from:
 ---
 
 My name is Dan Lynch, and I am a postdoc in Mechanical Engineering at Northwestern University (Evanston, IL).
-My research interests include limbed locomotion for robotic exploration in complex environments, nonlinear dynamics, geometric mechanics and control, granular rheology, fluid mechanics, and gait rehabilitation and prosthetics.
+My research interests are wide-ranging, including novel and bioinspired robot design and control for exploration in complex environments, as well as granular and fluid mechanics, gait rehabilitation and prosthetics, and ecology.
+The common themes underpinning these interests are nonlinear dynamics, geometric mechanics, and control theory.
+I love a good mathematical problem but I also love seeing its solution make a positive difference in the real world.
 
 I obtained my Ph.D. in Mechanical Engineering from Northwestern University in September 2026, and my dissertation topic was "Dynamic Legged Robotic Locomotion on Yielding Terrain".
 I work under the supervision of Prof. Kevin M. Lynch (no relation!) and Prof. Paul B. Umbanhowar at the [Center for Robotics and Biosystems](https://robotics.northwestern.edu/) at Northwestern University.
 Besides Kevin and Paul, the other members of my committee were Jason Pusey (DEVCOM Army Research Laboratory) and Prof. Aaron M. Johnson (Carnegie Mellon University).
 
 My research has been [published](publications) in IEEE Transactions on Robotics and IEEE Robotics and Automation Letters, and I have [presented](talks) my work at the IEEE International Conference on Robotics and Automation, the American Control Conference, and the Global Physics Symposium (formerly the March Meeting) of the American Physical Society.
-
-<!-- I believe that engineers are obliged to put their skills to work for the betterment of all members of society, and this belief has led to a growing interest in lower-limb prosthetics, orthotics, and exoskeletons---devices that can help people with limb impairments to preserve their sense of agency, remain active in their communities, and continue to lead fulfilling lives. -->
 
 I deeply enjoy [teaching](teaching), and I have served as a teaching assistant and guest lecturer for a number of courses at Northwestern University.
 I have also volunteered as a teacher at [Splash! At Northwestern](https://nusplash.learningu.org/), a yearly event where high school students from the greater Chicago area can enroll in small classes on subjects not typically taught in school, taught by undergrads, grad students, postdocs, and staff.
